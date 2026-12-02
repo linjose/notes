@@ -1,3 +1,12 @@
+---
+layout: post
+title: AI frameworks
+date: 2026-12-01
+reading_time: 20 min read
+tags: [AI]
+excerpt: 
+---
+
 目前主流的 AI 框架依照「底層訓練與推論」**以及**「上層 AI Agent 與應用編排」兩大技術層級，主要由各大科技巨頭與 AI 指標機構主導。
 
 以下依照**大廠／大品牌**分類，整理目前業界最具代表性的 AI 框架：
