@@ -57,7 +57,7 @@
 
 ---
 
-### ( 三、 核心深度學習與微調框架
+### (三)、 核心深度學習與微調框架
 
 底層皆須具備支援 CUDA 的 **PyTorch**，以及 Hugging Face 核心生態系套件（`transformers`、`datasets`、`accelerate`、`peft`、`trl`）與 4-bit 量化核心 **`bitsandbytes`**、**`triton`**。在微調框架上，針對 8GB 顯卡有以下兩種主流選擇（擇一安裝即可）：
 
