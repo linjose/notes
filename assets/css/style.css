@@ -829,3 +829,156 @@ footer.site,
     background: #1f1f1f;
   }
 }
+
+
+/* notes 版面微調 2026-12-17
+   亦可將下面內容放在 assets/css/，在 _includes/head.html 原樣式之後載入
+   <link rel="stylesheet" href="{{ '/assets/css/notes-layout.css' | relative_url }}"> */
+
+/* 共用導覽與閱讀欄 */
+:root {
+  --notes-sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+  --notes-link: #116555;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --notes-link: #77d6b8; }
+}
+header.site {
+  height: 56px;
+  padding-inline: 0;
+}
+header.site .nav {
+  width: 100%;
+  max-width: var(--max-width);
+  padding-inline: 24px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header.site .brand {
+  font: 700 1.2rem/1.3 var(--notes-sans);
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+header.site .dot {
+  background: var(--notes-link);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+main.wrap { padding-block: 2rem 3rem; }
+footer.site { margin-top: 1rem; }
+a:focus-visible { outline: 2px solid var(--notes-link); outline-offset: 4px; }
+header.site a:hover, .home .card > a:is(:hover, :focus-visible) h2 {
+  color: var(--notes-link);
+}
+
+/* 首頁的標題、摘要各佔一列，日期與標籤可共用一列。 */
+.home .card {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px 14px;
+  padding: 1.45rem 0;
+  overflow-wrap: anywhere;
+}
+.home .card:first-child { padding-top: 0; }
+.home .card > a, .home .card > p {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+.home .card h2 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.1vw, 1.5rem);
+  line-height: 1.42;
+  letter-spacing: 0;
+  text-wrap: pretty;
+}
+.home .card > p {
+  margin: 0;
+  font: 1rem/1.7 var(--notes-sans);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.home .card > p:empty { display: none; }
+.home .card .meta, .post > .article-meta {
+  font: 0.875rem/1.55 var(--notes-sans);
+  color: var(--muted);
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 7px;
+  font-variant-numeric: tabular-nums;
+}
+.home .card .meta { order: 1; }
+.home .card .meta span { white-space: nowrap; }
+.home .card > .tags, .post > .tags {
+  margin: 0;
+  display: inline-flex;
+  vertical-align: middle;
+  gap: 5px;
+  flex-wrap: wrap;
+  order: 2;
+}
+.home .card .tag, .post > .tags .tag {
+  height: auto;
+  font: 500 0.8rem/1.5 var(--notes-sans);
+  background: var(--surface);
+  color: var(--notes-link);
+  border: 1px solid var(--border);
+  padding: 1px 9px;
+  border-radius: 5px;
+}
+
+/* 文章標題與內文 */
+article.post { margin-top: 0.5rem; overflow-wrap: anywhere; }
+article.post > h1 {
+  margin: 0 0 0.7rem;
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  line-height: 1.35;
+  text-wrap: balance;
+  letter-spacing: -0.015em;
+}
+.post > .article-meta { vertical-align: middle; margin-right: 8px; }
+.post-content {
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+  margin-top: 1.3rem;
+  font-size: 1.125rem;
+  line-height: 1.85;
+}
+.post-content :is(h1,h2,h3,h4) {
+  margin: 2rem 0 0.8rem;
+  line-height: 1.48;
+  letter-spacing: 0;
+  scroll-margin-top: 76px;
+  text-wrap: pretty;
+}
+.post-content :is(h1,h2) { font-size: 1.55rem; }
+.post-content h3 { font-size: 1.3rem; }
+.post-content :is(p,ul,ol,blockquote,pre,table) { margin-block: 1.15em; }
+.post-content :is(ul,ol) :is(ul,ol) { margin-block: 0.5em; }
+.post-content li { margin-block: 0.45em; }
+.post-content hr { margin-block: 2rem; }
+.post-content blockquote { color: var(--muted); font-size: 1em; border-color: var(--notes-link); }
+.post-content > :first-child { margin-top: 0; }
+.post-content a { text-decoration: underline; text-underline-offset: 0.2em; color: var(--notes-link); }
+.post-content pre { max-width: 100%; overflow-x: auto; overflow-wrap: normal; }
+.post-content table { display: block; overflow-x: auto; max-width: 100%; overflow-wrap: normal; }
+.post-content :is(th,td) { min-width: 6em; padding: 10px; }
+@media (max-width: 900px) {
+  header.site .nav { padding-inline: 20px; }
+}
+@media (max-width: 600px) {
+  main.wrap { padding-block: 1.35rem 2rem; }
+  .home .card { padding-block: 1.2rem; gap: 8px 10px; }
+  .post-content { font-size: 1.0625rem; padding-top: 1.15rem; }
+  .post-content :is(h1,h2) { font-size: 1.3rem; }
+  .post-content h3 { font-size: 1.17rem; }
+  .post-content pre { padding: 0.9rem; }
+}
