@@ -1,0 +1,622 @@
+2026-12-15-self-training.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  - QLoRA
+  summary: 手上有一張消費級顯示卡，可以微調多大的模型？從 QLoRA、LoRA 到全參數微調，逐一比較 3B 模型的顯存需求。
+2026-12-12-Meta-Muse-AI.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  - Meta
+  summary: 個人化 AI 代理如何記住使用者偏好、理解情境並執行任務？從 Meta Muse 的產品設計看背後的技術架構。
+2026-12-07-AI-NES.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  - Gemma
+  - VLM
+  summary: 用 RTX 4060 和 Gemma 4 讀取遊戲畫面、判斷下一步，再把指令送回模擬器。當推論速度跟不上遊戲時，如何讓兩者同步？
+2026-12-03-asian-ai-talent-strategy.md:
+  topic: 產業與政策
+  keywords:
+  - 人才培育
+  - 亞洲
+  summary: 從程式教育、產學合作到人才認證，整理亞洲主要經濟體培養 AI 人才的做法，並比較各國政策重點。
+2026-12-01-ai-framework.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  - 深度學習
+  summary: 從底層模型訓練與推論，到上層 AI Agent 的應用編排，依開發團隊整理常見框架與適用情境。
+2026-11-28-slm..md:
+  topic: AI 模型與訓練
+  keywords:
+  - SLM
+  - LLM
+  summary: 整理小型語言模型的代表性產品與應用情境，探討運算資源與部署環境如何影響模型選擇。
+2026-11-25-physical-ai.md:
+  topic: 技術應用
+  keywords:
+  - Physical AI
+  - 機器人
+  summary: 從模擬環境、開源模型到機器人實作，整理具身智慧的技術發展與應用場景。
+2026-11-22-Edge-Multimodal-Models.md:
+  topic: 推論與算力
+  keywords:
+  - Edge AI
+  - GPU
+  summary: 在顯存有限的邊緣設備上，如何安排影像、語音和文字模型的運算？從模型選擇到部署逐步說明。
+2026-11-17-lancedb.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - LanceDB
+  - 向量資料庫
+  summary: 向量資料庫如何處理文字、影像和嵌入向量？從 LanceDB 的儲存方式看多模態資料管理。
+2026-11-15-post-training-fine-tuning.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  - 微調
+  summary: 釐清後訓練與微調的關係，整理語言模型完成預訓練後，如何調整能力與回應方式。
+2026-11-11-Playwright.md:
+  topic: 開源工具與雲端
+  keywords:
+  - Playwright
+  - 自動化
+  summary: Playwright 是由微軟（Microsoft）開源的現代化網頁自動化與端到端測試框架，其 Python 語言版本（playwright-python）廣泛應用於自動化測試與動態網頁爬蟲領域。
+2026-11-09-chula-ai.md:
+  topic: 產業與政策
+  keywords:
+  - 泰國
+  - 大學
+  summary: 泰國朱拉隆功大學（Chulalongkorn University，簡稱 Chula）是泰國具代表性的高等教育與研究機構。面對人工智慧技術快速發展，該校成立人工智慧中心（Chula AI），整合校內人工智慧研究人才、跨領域研究資源…
+2026-11-04-ASEAN-AI-ORG.md:
+  topic: 產業與政策
+  keywords:
+  - 東協
+  - 研究機構
+  summary: 東南亞的人工智慧（AI）研究主要集中在國家級科技計畫、頂尖大學學術中心、跨國研發實驗室以及區域合作組織。
+2026-11-02-AI-FDE.md:
+  topic: AI 代理與開發
+  keywords:
+  - FDE
+  - AI Agent
+  summary: 過去，軟體工程師的核心價值在於掌握程式語言、熟悉開發框架、理解系統架構，以及具備解決技術問題的能力。一個工程師能夠寫多少程式碼、完成多少功能，往往是衡量其技術能力的重要指標。
+2026-10-27-NV-model.md:
+  topic: AI 模型與訓練
+  keywords:
+  - NVIDIA
+  - 開源模型
+  summary: 近年 NVIDIA 不僅在硬體與晶片領域佔據主導地位，在開源 AI 模型生態系中亦大幅加碼。透過在 Hugging Face（nvidia 官方帳號）釋出的 600 多款開源模型、訓練數據集（Datasets）與可重現的訓練 Re…
+2026-10-26-Claude-Duet.md:
+  topic: AI 代理與開發
+  keywords:
+  - Claude
+  - AI Agent
+  summary: 生成式人工智慧（Generative AI）的發展，正逐漸從以文字問答、內容生成與程式碼撰寫為主的對話式工具，轉向能夠理解工作情境、主動辨識任務、操作外部應用程式，並持續完成多步驟工作的人工智慧代理（AI Agent）。這項轉變意…
+2026-10-24-llms-txt.md:
+  topic: 開源工具與雲端
+  keywords:
+  - llms.txt
+  - JSON-LD
+  summary: 將 llms.txt 自動化部署腳本 與 JSON-LD 結構化資料實作 整合為完整實作指南：
+2026-10-22-distributed-ai.md:
+  topic: 推論與算力
+  keywords:
+  - 分散式推論
+  summary: 分散式 GPU 技術與開源生態系：架構、專案分層及整合方案 一、前言 隨著大型語言模型（Large Language Models, LLM）、多模態人工智慧及 AI Agent 應用快速發展，AI 系統的運算需求已從單一 GPU…
+2026-10-18-post-training.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  - 微調
+  summary: 隨著大型語言模型（Large Language Models, LLMs）的快速發展，人工智慧模型的技術競爭，已不再完全取決於預訓練階段所使用的參數規模、資料數量與運算資源。如何在既有基礎模型之上，進一步改善指令遵循、推理能力、專…
+2026-10-16-AI-Security.md:
+  topic: 技術應用
+  keywords:
+  - AI 安全
+  summary: — 聚焦 AI SOC、AI Agent Security、AI Red Team 與 AI Supply Chain Security
+2026-10-12-TVM.md:
+  topic: 推論與算力
+  keywords:
+  - TVM
+  - 模型編譯
+  summary: 在人工智慧快速發展的趨勢下，深度學習模型的開發與訓練已逐漸成熟，但如何讓模型在不同硬體平台上高效率地執行，仍然是 AI 系統部署的重要挑戰。相同的模型在資料中心 GPU、邊緣運算裝置、嵌入式系統及 CPU 上執行時，可能因為硬體架…
+2026-10-07-Gemma4-E4BQ4.md:
+  topic: AI 模型與訓練
+  keywords:
+  - Gemma
+  - 量化
+  summary: Gemma 4 是 Google DeepMind 推出的新一代開放權重模型系列，除了文字生成、程式設計與推理能力外，也原生支援多模態輸入。其中 Gemma 4 E4B 特別針對行動裝置與筆記型電腦等資源受限環境設計，在適當量化後…
+2026-10-04-USDT-Self-Custody.md:
+  topic: 跨域筆記
+  keywords:
+  - 加密貨幣
+  summary: 以自主管理（Self-Custody）錢包 + MetaMask + USDT作為教學範例，並以 Ethereum/ERC-20 為主要示範。USDT 目前也存在於 Tron、Solana、TON、Avalanche、BNB Sm…
+2026-10-01-storage-comparison.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - 分散式儲存
+  - 雲端
+  summary: 「捨棄 MinIO 改用 Apache Ozone」的現象，主要源於 MinIO 的商業授權策略轉嚴 以及 Ozone 在超大規模 S3 與大數據分析領域的技術優勢。
+2026-09-29-MiniMind-O.md:
+  topic: AI 模型與訓練
+  keywords:
+  - 多模態
+  - 語音
+  summary: MiniMind-O 定位為「超小型、端到端、語音原生（speech-native）的 Omni 多模態模型」。 是一個約 1 億參數規模的端到端 Omni 模型，透過 Thinker–Talker 雙路徑架構，將文字、語音與視覺…
+2026-09-27-Stablecoin.md:
+  topic: 跨域筆記
+  keywords:
+  - 加密貨幣
+  summary: 真正具有全球「民間美元」效果的，目前主要還是 USDT，其次是 USDC。 有些高通膨、外匯管制或法幣信任不足的國家，民眾確實會把收入換成美元穩定幣保存， 但多數情況仍是「法幣負責繳稅、薪資、日常小額交易，穩定幣負責儲蓄、跨境支付…
+2026-09-23-slm.md:
+  topic: AI 模型與訓練
+  keywords:
+  - SLM
+  summary: 小語言模型（Small Language Models, SLM，通常參數規模在 10B 以下，如 1B~9B）技術迎來爆發，許多模型在文字處理、邏輯推理與特定任務上的表現已能媲美早期的大型模型。
+2026-09-20-DAMO-RADAR.md:
+  topic: 技術應用
+  keywords:
+  - 醫療
+  - 電腦視覺
+  summary: DAMO RADAR（Rapid Abdominal Diagnosis with AI and Radiology）是由阿里巴巴達摩院（DAMO Academy）聯合浙江大學醫學院附屬第一醫院等機構共同研發的通用醫療影像大模型。…
+2026-09-18-malecns.md:
+  topic: 技術應用
+  keywords:
+  - 神經科學
+  - 開放資料
+  summary: 2026 年，神經科學與人工智慧研究迎來一項重要里程碑：研究團隊完成成年雄性果蠅（Drosophila melanogaster）完整中樞神經系統的神經連接圖譜 MaleCNS。
+2026-09-14-oss-ai-lab.md:
+  topic: 產業與政策
+  keywords:
+  - 亞洲
+  - 開源
+  summary: 「有組織、有跨機構合作、有自己維護的 OSS／open model，而且願意讓外部團隊進來共同貢獻」，亞洲有幾個比一般大學 AI Lab 值得接觸。
+2026-09-12-ai-human-sovereignty.md:
+  topic: 產業與政策
+  keywords:
+  - 自動化
+  summary: 隨著人工智慧（AI）與自動化技術在算力、模型規模與自主決策能力上的飛躍性突破，職場與日常生活的邊界正在被重新定義。儘管 AI 在數據處理、模式識別與內容生成方面展現出超越人類的效率，但在許多核心領域，人類的不可替代性依然是維持社會…
+2026-09-11-CloudflareTunnel.md:
+  topic: 開源工具與雲端
+  keywords:
+  - Cloudflare
+  - 雲端
+  summary: 適用環境： Ubuntu 26.04、4G/LTE Router、CGNAT、Web Server / API Server 文件版本： 2026-09 Cloudflare 設定方式： Remotely-managed Tunn…
+2026-09-09-STT-TTS.md:
+  topic: AI 模型與訓練
+  keywords:
+  - 語音
+  summary: 語音模型STT/TTS
+2026-09-05-gradio-hfspaces.md:
+  topic: 推論與算力
+  keywords:
+  - Hugging Face
+  summary: '建立依賴套件檔 requirements.txt: 告知平台需要安裝哪些 Python 函式庫. 在頁面上的 Files 頁籤點擊 Add file -> Create new file，檔名輸入 requirements.txt…'
+2026-09-03-oss-training.md:
+  topic: 產業與政策
+  keywords:
+  - 開源
+  - 人才培育
+  summary: 開源軟體人才培育的核心，不應僅停留在 Git、GitHub、程式語言或開源工具操作等基礎技能，而應以培養能夠實際參與國際開源專案、持續貢獻程式碼與技術成果，並逐步取得社群信任與角色認可的人才為目標。
+2026-08-30-hermes-agent-installation.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  - Hermes
+  summary: Hermes Agent 支援 Linux、macOS、WSL2 及 Android Termux。Linux 環境安裝前主要需要確認：
+2026-08-22-vercel-netlify.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 雲端
+  summary: Vercel 與 Netlify 皆為現代前端與 JAMstack 託管平台的領航者，但在核心技術優化與生態系側重上有所不同。
+2026-08-20-sglang.md:
+  topic: 推論與算力
+  keywords:
+  - SGLang
+  - LLM
+  summary: SGLang（Structured Generation Language）是由加州大學柏克萊分校（UC Berkeley）LMSYS 團隊（即開發 Chatbot Arena 的知名團隊）所開源的高效能大語言模型（LLM）推論與…
+2026-08-16-kimiai.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  summary: Kimi K3 是月之暗面（Moonshot AI）推出的 2.8 兆（2.8T）參數開放權重模型，主打長程程式設計、100 萬 Token 上下文與原生多模態能力。
+2026-08-12-daily-agentic.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  summary: 從 Personal Assistant 到 My Future Life Digital Twin
+2026-08-10-ai-summary-2026Q3.md:
+  topic: 產業與政策
+  keywords:
+  - AI 趨勢
+  summary: OpenAI ChatGPT Work & Sites
+2026-08-06-Sovereign-AI-II.md:
+  topic: 產業與政策
+  keywords:
+  - 主權 AI
+  summary: 近年來，「主權 AI（Sovereign AI）」成為各國政府與科技產業的重要議題。然而，多數討論仍聚焦於本國語言、文化、法規與價值觀，例如建立符合國家文化的大型語言模型（LLM），或避免敏感議題受到國外模型影響。
+2026-08-03-State-owned-AI.md:
+  topic: 產業與政策
+  keywords:
+  - 主權 AI
+  summary: 截至 2026 年 8 月，各國家具代表性的**基礎模型、AI 公司、開源模型或國家級主權 AI **，包含分成以下幾個層次。
+2026-07-29-health-cycling-training.md:
+  topic: 技術應用
+  keywords:
+  - 運動科技
+  summary: Version 1.1 適用場域：長照 C 據點、日間照顧中心、社區關懷據點、醫院復健中心及企業健康促進空間
+2026-07-27-ai-dqa.md:
+  topic: AI 代理與開發
+  keywords:
+  - 文件管理
+  summary: AI 不只是文件產生者（Author），更應成為品質審查者（Reviewer）；人員則是最終決策者（Approver）。
+2026-07-26-Hermes-Agent.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  - Hermes
+  summary: 如果最近在研究 OpenClaw、Claude Code、OpenHands、AutoGen、LangGraph 等 AI Agent，那 Hermes Agent 絕對是 2026 年最值得深入了解的專案之一。
+2026-07-23-Best-AI-FW.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  - 開源
+  summary: 2026 年的 AI 代理 (Agent) 框架領域可謂呈現爆發性成長。從最初圍繞 LLM API 的實驗性封裝，如今已發展成一個成熟的框架生態系統，每個框架都有其獨特的架構、理念與權衡。
+2026-07-21-OpenWrt-router-list.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 網路
+  summary: 以下整理的是 目前 OpenWrt 24.x 系列支援的台灣三大品牌 ASUS、D-Link、Zyxel 路由器。 由於 OpenWrt 的支援名單會持續增加，以下以一般消費者較常見、且目前仍具有實際使用價值（避免列入 Flash…
+2026-07-19-webRcade.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 自架服務
+  summary: 打造私有化內網主機遊戲復刻平台：從容器編排、資料結構本地化到安全上下文配置。
+2026-07-09-model-modify.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  summary: 因為 Qwen3.5:9b 採用了 Gated Delta Network (GDN) 混合架構（線性注意力與標準注意力混合），如果想直接做傳統的白盒機率分佈對齊（Logit Distillation），在不同架構間的數學對齊難度…
+2026-07-08-KV-Cache.md:
+  topic: 推論與算力
+  keywords:
+  - LLM
+  - 推論
+  summary: KV Cache（Key-Value Cache，鍵值快取）可以說是大型語言模型（LLM）推理（Inference）最重要的效能優化技術之一。如果沒有 KV Cache，像 ChatGPT、Claude、Gemini、Llama …
+2026-07-05-remote-memcpy.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - 分散式系統
+  summary: 如何讓 Agent 在大型分散式系統中，以更低延遲取得資料、呼叫工具及管理記憶體。
+2026-06-29-read-card.md:
+  topic: 技術應用
+  keywords:
+  - 讀卡機
+  summary: 可以使用 Ubuntu 的 PC/SC 套件測試。
+2026-06-27-AI-ACID-CAP.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - 分散式系統
+  summary: 在傳統關係型資料庫中，為了保證 ACID（特別是 I - 隔離性 與 C - 一致性），系統通常需要付出巨大的鎖（Lock）與日誌（WAL）開銷。AI 的介入主要是為了極小化鎖爭用（Lock Contention）並優化資源分配。
+2026-06-24-LLM-compare.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  summary: 💡 核心結論：目前的 AI 架構趨勢是「多模型組合（Multi-LLM）」，沒有任何一個模型能完美勝任所有任務。
+2026-06-22-Google-IO-26-Developer-Keynote-zh.md:
+  topic: 產業與政策
+  keywords:
+  - Google
+  summary: 這部影片是 Google I/O '26 的 Developer Keynote（開發者主題演講） [00:09]，核心主題圍繞在 AI 模型的演進，以及如何從「AI 輔助（Assist）」邁向以「AI 代理（Agents）」為核…
+2026-06-20-AI-26-05to06.md:
+  topic: 產業與政策
+  keywords:
+  - AI 趨勢
+  summary: OpenAI 在 6 月份密集釋出了數項將 AI 軟體推進至實體科學應用的重量級研究：
+2026-06-18-Edge-AI.md:
+  topic: 推論與算力
+  keywords:
+  - Edge AI
+  summary: Edge AI（邊緣人工智慧）的生態系正經歷從「單純的電腦視覺與語音辨識」向「本地端小型語言模型（SLM）與代理工作流（Agentic Workflows）」的典範轉移。 為了將這些複雜的生態系結構化，我們將從硬體平台與軟體生態系…
+2026-06-13-Agentic-AI.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI Agent
+  summary: 依照目前的社群活躍度（包含 GitHub Stars、開發者討論熱度、產業實際落地率）進行梯隊排序整理如下。
+2026-06-09-distributed-gpu.md:
+  topic: 推論與算力
+  keywords:
+  - 分散式推論
+  - GPU
+  summary: 分散式推論開源專案
+2026-05-31-Republic-Scholar-LLM.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  summary: ScholarLM is an open-source Chinese language model alignment project focused on intellectual traditions, cultural l…
+2026-05-29-Hybrid-Graph-RAG-installation-sop.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - RAG
+  - 知識圖譜
+  summary: 以下整理為適用於 Ubuntu 26.04 的《Local Hybrid Graph RAG 安裝與建置 SOP》，已將原始內容工程化、命令化，並補充實際部署時容易踩坑的 Linux / CUDA / Python 環境問題。
+2026-05-26-hybrid-graphRAG.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - RAG
+  - 知識圖譜
+  summary: 本標準作業程序（SOP）旨在指導技術團隊如何在限定的本地端硬體資源下，成功建置一套高度可行的「混合型圖形檢索增強生成系統（Local Hybrid Graph RAG）MVP」。
+2026-05-23-2engineers-lean-AI-SDLC.md:
+  topic: AI 代理與開發
+  keywords:
+  - 軟體工程
+  summary: 這是工程師 B 發揮最大價值的階段，分為「人工審查」與「機制固化」兩步：
+2026-05-20-clika.md:
+  topic: 推論與算力
+  keywords:
+  - 模型壓縮
+  - Edge AI
+  summary: 「模型越來越大，但真正能部署到裝置上的 AI 太少。」 CLIKA 就是在解這個問題。
+2026-05-17-Dev-with-AI.md:
+  topic: AI 代理與開發
+  keywords:
+  - 軟體工程
+  summary: 近年來隨著大型語言模型（LLM）的推理能力提升，以及 Agentic Workflow（代理工作流）的成熟，AI 與軟體開發的協作已經從單純的「程式碼自動補全（Auto-complete）」，演進到「脈絡感知（Context-Aw…
+2026-05-14-AI-Stack-and-Company.md:
+  topic: 產業與政策
+  keywords:
+  - AI 趨勢
+  summary: 如果先排除硬體（GPU、資料中心、晶片）這一層，真正要把 AI 技術做起來，核心其實是「軟體、資料、系統、產品化能力」的整套堆疊。現在全球強的 AI 公司，不只是模型強，而是把下面這些能力串成完整生態。
+2026-05-11-AI-company-lists.md:
+  topic: 產業與政策
+  keywords:
+  - AI 趨勢
+  summary: 整理目前國際上較具代表性的 AI 軟體大廠／平台公司。包含美國、歐洲、印度、中國等主要 AI 生態系。
+2026-05-08-ubuntu-ai-os.md:
+  topic: 推論與算力
+  keywords:
+  - Ubuntu
+  summary: Ubuntu 26.04 LTS 沒有直接把自己命名成「AI OS」，但 Canonical 的方向已經非常明顯：
+2026-05-02-offline-website.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 網路
+  summary: 「可控、安全、教育導向的離線網路環境」，可以完全避開廣告、演算法、甚至不適合內容 👍 整理實際可行的架構 + 工具組合，可以從簡單做到進階。
+2026-04-28-2026-spring-new-ai.md:
+  topic: 產業與政策
+  keywords:
+  - AI 趨勢
+  summary: 2026 年春季的開源 AI 領域發展極為迅速，最大的趨勢是開源模型在「Agentic 工作流」、「複雜程式碼生成」以及「工具呼叫（Tool-calling）穩定性」上，已經完全追平甚至超越部分閉源巨頭。這對於推動自主代理框架（如…
+2026-04-25-gpt-coding.md:
+  topic: AI 代理與開發
+  keywords:
+  - 程式開發
+  summary: GPT 很強，但它不理解你的專案脈絡，也不會幫你負責結果。
+2026-04-20-Qwen-Whisper-Piper-VTube.md:
+  topic: AI 代理與開發
+  keywords:
+  - 語音
+  summary: ✔ 本質上是「本地 AI 系統」 ✔ 可以做到完全離線 ✔ 只在「下載模型」時需要網路
+2026-04-09-AI-trends-research.md:
+  topic: 產業與政策
+  keywords:
+  - AI 趨勢
+  summary: 以下是一篇整理好的「2026年4月 AI Trends Research」（適合報告/簡報/策略分析使用），結合最新新聞與研究觀點，分為趨勢總覽、關鍵主題、機會與風險三大部分。
+2026-04-07-Sovereign-AI.md:
+  topic: 產業與政策
+  keywords:
+  - 主權 AI
+  summary: 隨著各國發展「主權 AI（Sovereign AI）」，人工智慧不再只是工具，而成為具備決策、監控與執行能力的戰略主體。當多個主權 AI 系統同時存在於國際體系中，並被賦予「保護人類」的倫理約束時，將產生內在衝突：全球人類利益與國…
+2026-04-04-ebook-reader-app.md:
+  topic: 跨域筆記
+  keywords:
+  - 電子書
+  summary: 使用 Android 開放式彩色電子紙閱讀器（如 BOOX、HyRead Gaze、Bigme），最大的優勢就是「不被單一書城綁定」，可以自由安裝各種 App，打造最適合自己的閱讀與工作環境。
+2026-04-02-automatic-process.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 自動化
+  summary: Microsoft Power Automate Desktop
+2026-03-29-mirror-wikipedia.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 自架服務
+  summary: 要把 Wikipedia 做成離線版本（mirror），其實有幾種常見方法，從「簡單下載閱讀」到「完整本地伺服器」都有。
+2026-03-28-openclaw-token-costs.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  summary: 👉 但！實際成本通常遠高於這句話本身（因為還有 system prompt + context）
+2026-03-24-hospital-carbon-system.md:
+  topic: 技術應用
+  keywords:
+  - 醫療
+  - 碳管理
+  summary: 醫院的碳排特性（如：麻醉氣體、醫療廢棄物處理、24小時空調與設備用電）有別於一般企業，因此系統必須在符合 ISO 14064 標準的前提下，具備高度的彈性與查證追溯能力。
+2026-03-20-OpenClaw_pipeline.md:
+  topic: AI 代理與開發
+  keywords:
+  - OpenClaw
+  - 自動化
+  summary: 模型選型 + pipeline 設計 + 自動化生成流程。 整理一個在 Ubuntu 24.04 上實用、穩定、可擴展的架構。
+2026-03-16-AI_model_license.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 開源
+  - 授權
+  summary: 簡單說：Hugging Face 上的模型本身沒有統一授權，每個模型都有自己的 license，所以商業使用限制差異很大。目前主流模型大致可以分成幾類授權模式。
+2026-03-13-vLLM-OpenClaw.md:
+  topic: 推論與算力
+  keywords:
+  - OpenClaw
+  - vLLM
+  summary: 下面是一套 方案 C：Host 提供 LLM Server，VM 跑 OpenClaw Agent 的完整架構與安裝流程。 環境假設：
+2026-03-08-VLM-VLA.md:
+  topic: AI 模型與訓練
+  keywords:
+  - VLM
+  - VLA
+  summary: 語言模型（LLM/VLM）透過 Webcam 檢視並操作 DIY 機械手臂，即機器人領域中的 「視覺語言動作模型」（Vision-Language-Action, VLA） 應用。
+2026-03-07-openclaw-trackman.md:
+  topic: AI 代理與開發
+  keywords:
+  - OpenClaw
+  - 運動科技
+  summary: 使用 OpenClaw 基於 Python 的開源棒球數據抓取工具，如開發者為對接 Statcast/Savant 數據的工具。並將其轉換為 TrackMan 標準格式，核心在於「欄位映射 (Mapping)」與「單位轉換」。
+2026-03-05-proxmox-ve.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 雲端
+  summary: 嵌套虛擬化是一種虛擬化設置，即在一個虛擬機器監控器（Hypervisor）內部運行另一個虛擬機器監控器。簡單來說，就是「虛擬化中的虛擬化」。
+2026-03-05-openclaw-research.md:
+  topic: AI 代理與開發
+  keywords:
+  - OpenClaw
+  summary: 在 2026 年初，OpenClaw 不僅在開源社群爆紅，在學術與技術研究領域也引發了大量的探討。由於其「在地化優先（Local-first）」與「高度自主性」的特性，相關研究主要集中在 去中心化架構、安全性漏洞分析 以及 Age…
+2026-03-01-openclaw-postgres.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - OpenClaw
+  - PostgreSQL
+  summary: 截至 2026 年初，OpenClaw（前身為 Clawdbot/Moltbot）作為目前最熱門的開源 AI Agent 框架之一，已經有數種成熟的 PostgreSQL 整合方案。
+2026-02-20-openclaw.md:
+  topic: AI 代理與開發
+  keywords:
+  - OpenClaw
+  - AI Agent
+  summary: OpenClaw（前身為 Clawdbot 或 Moltbot）是 2026 年最受矚目的開源 AI 代理人（AI Agent）架構之一。與傳統的聊天機器人（Chatbot）不同，OpenClaw 被設計為一個**「對話優先」且「…
+2026-02-14-ohmyopencode.md:
+  topic: AI 代理與開發
+  keywords:
+  - OpenCode
+  summary: oh-my-opencode 是一個用來增強 opencode 使用體驗的插件/設定集合（類似於 Oh My Zsh 對 zsh 的強化方式），主要目的是讓使用者在終端機中更方便地使用 opencode 指令。
+2026-01-29-mobile-webML.md:
+  topic: 推論與算力
+  keywords:
+  - Edge AI
+  summary: 開發一個在 iPhone 上透過瀏覽器（Safari）運行的影像辨識 Web App，目前的技術路徑已經非常成熟。 這類應用通常被稱為 Web ML (Web Machine Learning) 或 PWA (Progressiv…
+2026-01-26-opencode.md:
+  topic: AI 代理與開發
+  keywords:
+  - OpenCode
+  summary: OpenCode 是一款近期在開發者社群中引起高度關注的 100% 開源 AI 編程代理人 (AI Coding Agent)。它主要針對習慣在終端機（Terminal）環境下工作的工程師設計，被視為專有軟體 Claude Cod…
+2026-01-21-2025-GPU.md:
+  topic: 推論與算力
+  keywords:
+  - GPU
+  summary: 👉 4080 是「個人最甜點 LLM 卡」之一
+2026-01-19-anthingllm-rag.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - RAG
+  summary: 這份指南是使用 AnythingLLM 打造一個既能檢索文件、又能處理圖片的 RAG（檢索增強生成） 系統。
+2026-01-14-sports-n-exercises.md:
+  topic: 技術應用
+  keywords:
+  - 運動科技
+  summary: 以下列出 20 間「量測、阻力、遊戲」相關廠商與品牌，涵蓋 AIoT 整合商，以及可以作為硬體搭配的製造商：
+2026-01-12-sme-food-ai.md:
+  topic: 技術應用
+  keywords:
+  - 食品製造
+  summary: 2026 年的台灣 AI 資服市場中，針對食品產業（從產地、製造到餐飲終端）的方案彙整如下， 在此依據產業鏈位置與功能應用分類，整理出目前活躍於台灣市場的 AI 方案名單。
+2026-01-09-hospital-ghg.md:
+  topic: 技術應用
+  keywords:
+  - 醫療
+  - 碳管理
+  summary: 整理適合醫院使用、且符合 ISO 14064-1（組織層級）的溫室氣體（GHG）盤查數據欄位建議。 依醫院實務（臨床、後勤、設施、採購）調整，可直接用於 內部盤查、第三方查證、或ESG/永續報告。
+2025-12-31-PostgreSQL-RAG-Guide.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - PostgreSQL
+  - RAG
+  summary: 這份指南將帶領你從基礎架構搭建到進階效能優化，利用 PostgreSQL 與 pgvector 打造高效能的檢索增強生成（RAG）系統。
+2025-12-20-Quantum-Computing.md:
+  topic: 跨域筆記
+  keywords:
+  - 量子運算
+  summary: 量子電腦（Quantum Computer）被視為下一世代關鍵運算技術，特別適合解決傳統電腦在以下領域難以有效處理的問題：
+2025-12-18-quantum-qiskit.md:
+  topic: 跨域筆記
+  keywords:
+  - 量子運算
+  summary: 本文彙整量子電腦基礎知識與 Qiskit 開源框架的學習資料，適合初學者從理論到實作逐步進階。資源以中文為主，涵蓋線上課程、教科書、教程與 GitHub 專案。[[1]][4]
+2025-12-13-Modern-Economics.md:
+  topic: 跨域筆記
+  keywords:
+  - 經濟學
+  summary: 本資料彙整了經濟學各大領域的里程碑理論、主要貢獻者及其核心概念的具體範例。
+2025-12-10-Coase-Theorem.md:
+  topic: 跨域筆記
+  keywords:
+  - 經濟學
+  summary: 寇斯定理（Coase Theorem）是經濟學中關於外部性問題的經典理論，核心思想是： 在零交易成本的理想情況下，只要產權（財產權）界定清晰，無論初始產權歸誰，市場參與者都能透過自由協商，自動達成資源最優配置，達到經濟效率，政府無…
+2025-12-02-comfyui.md:
+  topic: AI 代理與開發
+  keywords:
+  - ComfyUI
+  summary: ComfyUI 是一款 基於節點（Node-based）流程的 Stable Diffusion 介面，讓使用者能以「拖拉節點」的方式，直覺地建立、調整與管理整個 AI 影像生成流程。
+2025-11-25-oss-trends.md:
+  topic: 開源工具與雲端
+  keywords:
+  - 開源
+  summary: 🇺🇸 美國：第 14028 號行政命令 (Executive Order 14028)
+2025-11-20-YOLO-and-YOLO-on-mobile.md:
+  topic: 推論與算力
+  keywords:
+  - Edge AI
+  - YOLO
+  summary: YOLOv8 官方套件為 ultralytics
+2025-11-14-AHP-QFD.md:
+  topic: 跨域筆記
+  keywords:
+  - 決策分析
+  summary: AHP 是一種多準則決策方法，透過層級結構與成對比較，協助決策者在多重因素下做出客觀權重分配與選擇。
+2025-11-06-webgis.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - PostGIS
+  summary: 以下是常見的 WebGIS 選項，依照類型（完整平台 / 前端框架 / 伺服器 / 雲端服務）整理
+2025-11-04-postgres-postgis.md:
+  topic: 資料庫與分散式系統
+  keywords:
+  - PostgreSQL
+  - PostGIS
+  summary: PostgreSQL 是一個功能強大的物件關聯式資料庫系統，PostGIS 則是為 PostgreSQL 擴充地理空間資料處理能力的套件。安裝 PostGIS 需先有 PostgreSQL，接著在目標資料庫中執行 SQL 指令 C…
+2025-10-23-pricing-of-cloud-ghgsys.md:
+  topic: 技術應用
+  keywords:
+  - 醫療
+  - 碳管理
+  summary: 👉 目的：讓用戶「體驗到有價值」，但想產出正式報告或跨部門追蹤時必須升級。
+2025-10-22-PACT.md:
+  topic: 跨域筆記
+  keywords:
+  - 學習方法
+  summary: “PACT” 是一個用於設計「小實驗」（tiny experiments）或低風險行動承諾的框架。Le Cunff 將其作為替代傳統線性目標設定（如「我要達到 X」）的方法，強調的是「行動／實驗」＋「持續／可追蹤」這樣的心態。(I…
+2025-10-20-counseling_process_model.md:
+  topic: 跨域筆記
+  keywords:
+  - 企業輔導
+  summary: 企業輔導（Business Counseling）是一個協助企業或組織釐清問題、制訂策略、強化能力並提升績效的專業過程。不同於心理輔導著重於個人內在狀態，企業輔導聚焦於組織診斷、策略規劃、制度改善與經營管理能力的建構。
+2025-09-21-hospital_admin_ai_tools.md:
+  topic: AI 代理與開發
+  keywords:
+  - AI 工具
+  summary: 這是一份適合醫院行政使用的AI工具清單。
+2025-09-18-sea-llm-list.md:
+  topic: AI 模型與訓練
+  keywords:
+  - LLM
+  - 東南亞
+  summary: 整理huggingface上的印尼文和越南文語言模型。 越南文的語言模型比想像中多，最大有18B，6-8B有18個。 是否好用還需要再測測看。
+2025-09-16-ai-tools.md:
+  topic: 技術應用
+  keywords:
+  - 醫療
+  - AI 工具
+  summary: 彙整企業在行政面所需要的AI工具。本篇著重於醫療健康服務相關產業！
