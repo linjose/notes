@@ -1,13 +1,40 @@
 ---
-layout: default
+layout: null
 ---
-<article class="post">
-  <h1>{{ page.title }}</h1>
-  <div class="article-meta">{{ page.date | date: "%b %d, %Y" }}{% if page.reading_time %} · {{ page.reading_time }}{% endif %}</div>
-  {% if page.tags %}
-  <div class="tags">{% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div>
-  {% endif %}
-  <div class="post-content">
-    {{ content }}
-  </div>
-</article>
+{% assign filename = page.path | split: '/' | last %}
+{% assign info = site.data.notes_index[filename] %}
+{% assign keys = page.keywords | default: info.keywords | default: page.tags %}
+{% assign duration = page.reading_time | default: page.readingTime | split: ' ' | first %}
+{% assign desc = page.summary | default: info.summary | default: page.excerpt | default: site.description %}
+<!doctype html>
+<html lang="{{ site.lang | default: 'zh-TW' | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title | default: 'notes' | escape }}</title>
+  <meta name="description" content="{{ desc | strip_html | strip_newlines | truncate: 160 | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/notes-home.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/notes-post.css' | relative_url }}">
+</head>
+<body class="reading">
+  {% include notes-header.html view="post" %}
+  <main class="reader">
+    <article class="post">
+      <header class="post-heading">
+        <h1>{{ page.title | escape }}</h1>
+        <div class="meta article-meta">
+          <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y.%m.%d' }}</time>
+          {% if duration %}<span>約 {{ duration | escape }} 分鐘</span>{% endif %}
+          {% if keys and keys.size > 0 %}
+          <div class="labels tags">{% for key in keys %}<span>{{ key | escape }}</span>{% endfor %}</div>
+          {% endif %}
+        </div>
+      </header>
+      <div class="post-content">
+        {{ content }}
+      </div>
+    </article>
+    <footer class="post-end">{% include notes-return.html %}</footer>
+  </main>
+</body>
+</html>
