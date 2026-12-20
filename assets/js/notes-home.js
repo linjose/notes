@@ -117,4 +117,53 @@
   };
   show(small.matches?'':'topics');update();
   document.querySelectorAll('.js').forEach(el=>el.hidden=false);
+
+  // 留在同一分頁的列表狀態，不把關鍵字寫進網址。
+  const side = document.querySelector('.side');
+  const storageKey = 'notes:list:' + location.pathname.replace(/index\.html$/, '');
+  function snapshot(link) {
+    return {
+      article: new URL(link.href,location.href).pathname,
+      query: $('query').value, kind, selection, limit, expanded, mode,
+      open: [...$('months').children].map(d=>d.open),
+      scroll: [window.scrollY, side.scrollTop, $('topics').scrollTop, $('months').scrollTop]
+    };
+  }
+  function remember(event) {
+    const link=event.target.closest('a.article-link, a.archive-link');
+    if(!link || event.defaultPrevented || location.protocol==='file:') return;
+    const state=snapshot(link);
+    try { history.replaceState({...history.state,notesList:state},''); } catch {}
+    try { sessionStorage.setItem(storageKey,JSON.stringify(state)); } catch {}
+  }
+  $('page').addEventListener('click',remember);
+  $('page').addEventListener('auxclick',remember);
+  function savedList(){
+    if(location.hash!=='#return-to-list') return history.state?.notesList;
+    let state;
+    try {
+      const saved=JSON.parse(sessionStorage.getItem(storageKey));
+      const source=new URL(document.referrer);
+      if(source.origin===location.origin && source.pathname===saved?.article) state=saved;
+    } catch {}
+    try { history.replaceState({...history.state,notesList:state},'',location.pathname+location.search); } catch {}
+    return state;
+  }
+  const saved=savedList();
+  if(saved && Array.isArray(saved.scroll) && Array.isArray(saved.open)){
+    const available=saved.kind==='tag'?tags:topics;
+    if(available.has(saved.selection)){selection=saved.selection;kind=saved.kind;}
+    $('query').value=saved.query||'';
+    limit=Math.max(10,Math.min(rows.length,Number(saved.limit)||10));
+    expanded=!!saved.expanded;
+    [...$('months').children].forEach((d,i)=>{ d.open=!!saved.open[i]; });
+    show(saved.mode==='months'?'months':saved.mode==='topics'||!small.matches?'topics':'');
+    update();
+    requestAnimationFrame(()=>{
+      side.scrollTop=saved.scroll[1]||0;
+      $('topics').scrollTop=saved.scroll[2]||0;
+      $('months').scrollTop=saved.scroll[3]||0;
+      window.scrollTo(0,saved.scroll[0]||0);
+    });
+  }
 })();
