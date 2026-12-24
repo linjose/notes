@@ -1,4 +1,11 @@
-# Distributed Llama 分散式 AI 推論叢集安裝與操作手冊
+---
+layout: post
+title: Distributed Llama 分散式 AI 推論叢集安裝與操作手冊
+date: 2026-12-21
+reading_time: 30 min read
+tags: [AI]
+excerpt: 
+---
 
 **適用環境：Ubuntu Server 24.04 LTS、浩鑫 SH87、6 台 CPU 主機**
 
