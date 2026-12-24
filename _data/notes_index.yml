@@ -1,3 +1,9 @@
+2026-12-21-Distributed-Llama-installation.md:
+  topic: Distributed Llama 分散式 AI 推論叢集安裝與操作手冊
+  keywords:
+  - Llama
+  - Distributed
+  summary: 本篇研究方向是「增加 CPU 與記憶體節點，是否可以持續提升 AI 運算效能」。
 2026-12-15-self-training.md:
   topic: AI 模型與訓練
   keywords:
